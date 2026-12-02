@@ -63,7 +63,7 @@
   }
   </script>
   <style>
-    /* Phones: show the calendar right after the headline, before the lead and the form. */
+    /* Phones: show the screenshots right after the headline, before the lead and the form. */
     @media (max-width: 560px) {
       .app-hero { gap: 20px; }
       .app-hero-copy { display: contents; }
@@ -73,6 +73,11 @@
       .app-hero-media .shot { width: 220px; }
       .app-hero-copy > .lead, .app-hero-copy > .join { order: 2; }
     }
+    .hero-pair { position: relative; display: flex; justify-content: center; align-items: flex-start; width: min(520px, 100%); padding: 10px 0 30px; }
+    .app-hero-media .hero-pair .shot { width: 52%; max-width: 270px; }
+    .hero-pair .back { transform: translate(20%, 0) rotate(-5deg); }
+    .hero-pair .front { position: relative; z-index: 1; transform: translate(-16%, 34px) rotate(2deg); }
+    @media (max-width: 560px) { .app-hero-media .hero-pair .shot { width: 50%; } }
     .soon { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: rgba(185,163,232,.14); color: var(--app); font-size: 14px; font-weight: 600; }
     .soon::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #FF3B30; }
     .join { display: flex; flex-direction: column; gap: 10px; max-width: 480px; }
@@ -142,7 +147,7 @@
         </form>
       </div>
       <div class="app-hero-media">
-        <img class="shot" src="images/shot-tenderday-calendar.webp" alt="Tenderday calendar for November: a ring for each day, fuller on harder days, red dots on period days, and totals for days logged, hard days and period days" width="540" height="1169" fetchpriority="high">
+        <div class="hero-pair"><img class="shot back" src="images/shot-tenderday-calendar.webp" alt="Tenderday calendar for November: a ring for each day, fuller on harder days, red dots on period days, and totals for days logged, hard days and period days" width="540" height="1169" fetchpriority="high"><img class="shot front" src="images/shot-tenderday-hero-today.webp" alt="Tenderday Today screen for 18 November: “How’s today?” on cycle day 3, the dial set to Hard, and the line “Last cycle, days like this eased by day 4.”" width="540" height="1169" fetchpriority="high"></div>
       </div>
     </section>
 
@@ -159,7 +164,7 @@
 
     <section class="wrap section">
       <div class="split flip-split reveal">
-        <div class="split-media"><img class="shot" src="images/shot-tenderday-today.webp" alt="Tenderday Today screen for 18 November: “How’s today?” on cycle day 19, the dial set to Hard, and a note that last cycle, days like this eased by day 21" width="540" height="1169" loading="lazy"></div>
+        <div class="split-media"><img class="shot" src="images/shot-tenderday-today.webp" alt="Tenderday Today screen scrolled to the day’s log: Had flow on, symptoms cramps, low mood and tired, what I took or did, and a short note" width="540" height="1169" loading="lazy"></div>
         <div>
           <p class="eyebrow app">Your day</p>
           <h2>Period, symptoms and a note, when you want them.</h2>
