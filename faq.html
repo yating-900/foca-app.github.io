@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- GitHub Pages serves this file for /faq with HTTP 200 and cannot send a custom 301. -->
+  <script>
+    (function () {
+      var path = window.location.pathname.replace(/\/+$/, "") || "/";
+      if (path !== "/faq") return;
+      window.location.replace("/faq.html" + window.location.search + window.location.hash);
+    })();
+  </script>
   <title>Help / FAQ — Foca Studio</title>
   <meta name="description" content="Android notification and background help for Foca, plus notes on Pomodoro, Auto-Run, stretch breaks, and timer settings.">
   <link rel="canonical" href="https://foca.work/faq.html">
