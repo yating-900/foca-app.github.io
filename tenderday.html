@@ -188,10 +188,11 @@
       .app-hero-copy > .more { order: 2; }
     }
     .hero-pair { position: relative; display: flex; justify-content: center; align-items: flex-start; width: min(520px, 100%); padding: 10px 0 30px; }
-    .app-hero-media .hero-pair .shot { width: 52%; max-width: 270px; }
-    .hero-pair .back { transform: translate(20%, 0) rotate(-5deg); }
-    .hero-pair .front { position: relative; z-index: 1; transform: translate(-16%, 34px) rotate(2deg); }
-    @media (max-width: 560px) { .app-hero-media .hero-pair .shot { width: 50%; } }
+    .app-hero-media .hero-pair .shot { width: 48%; max-width: 250px; }
+    .hero-pair .shot { border: 0; border-radius: 0; box-shadow: none; filter: drop-shadow(0 24px 40px rgba(0,0,0,.5)); }
+    .hero-pair .back { transform: translate(5%, 0) rotate(-4deg); }
+    .hero-pair .front { position: relative; z-index: 1; transform: translate(-5%, 30px) rotate(3deg); }
+    @media (max-width: 560px) { .app-hero-media .hero-pair .shot { width: 48%; } }
     .points { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
     .point { background: var(--panel); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
     .point h3 { font-size: 24px; margin-bottom: 8px; }
@@ -218,7 +219,6 @@
       <a href="dayfold.html">Dayfold</a>
       <a href="core.html">Core</a>
       <a href="tenderday.html" aria-current="page" style="color: var(--ink)">Tenderday</a>
-      <a href="faq.html">Help</a>
     </nav>
   </header>
 
@@ -242,7 +242,7 @@
         <p class="faint more"><a href="#how-it-works">Read how it works</a></p>
       </div>
       <div class="app-hero-media">
-        <div class="hero-pair"><img class="shot back" src="images/shot-tenderday-calendar.webp" alt="Tenderday calendar for November: a ring for each day, fuller on harder days, red dots on period days, and a This month card counting Awful, Hard, Okay, Good and Great days, with 18 of 30 days logged and 3 period days" width="540" height="1214" fetchpriority="high"><img class="shot front" src="images/shot-tenderday-hero-today.webp" alt="Tenderday Today screen for 18 November: “How’s today?” on cycle day 3, the dial set to Hard, and the line “Last cycle, days like this eased by day 4.”" width="540" height="1169" fetchpriority="high"></div>
+        <div class="hero-pair"><img class="shot back" src="images/shot-tenderday-calendar.webp" alt="Tenderday calendar for November: a ring for each day, fuller on harder days, red dots on period days, and a This month card counting Awful, Hard, Okay, Good and Great days, with 18 of 30 days logged and 3 period days" width="540" height="1214" fetchpriority="high"><img class="shot front" src="images/shot-tenderday-hero-today.webp" alt="Tenderday Today screen for 18 November: “How’s today?” on cycle day 3, the dial set to Hard, and the line “Last cycle, days like this eased by day 4.”" width="540" height="1214" fetchpriority="high"></div>
       </div>
     </section>
 
