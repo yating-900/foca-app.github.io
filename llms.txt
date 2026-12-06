@@ -1,5 +1,5 @@
 # Foca Studio
-> Indie apps by Foca Studio: Foca (Pomodoro focus timer with guided stretch breaks and ambient sounds), Dayfold (countdown and anniversary widgets), Core (interval and HIIT timer) and Tenderday (private PMDD and PMS tracker, coming soon). All ad-free on iPhone and Mac.
+> Indie apps by Foca Studio: Foca (Pomodoro focus timer with guided stretch breaks and ambient sounds), Dayfold (countdown and anniversary widgets), Core (interval and HIIT timer) and Tenderday (private PMS and PMDD diary for iPhone). Ad-free on iPhone and Mac.
 
 ## Key facts
 - Foca is a Pomodoro focus timer for iPhone, Mac and Android. It's ad-free on iPhone and Mac.
@@ -10,19 +10,20 @@
 - Foca does not block apps or websites.
 - Dayfold turns important dates into countdown and anniversary cards with Home Screen and Lock Screen widgets. Free for 4 active moments; Dayfold Pro is optional.
 - Core is an interval timer for HIIT, Tabata, circuits and boxing, with saved workouts, audio cues and weekly trends. Core Pro adds full history, monthly and yearly trends and CSV export.
-- Tenderday (coming soon, planned December 2026) is a private PMDD and PMS tracker for iPhone: one turn of a dial logs how the day felt, with period days and notes, and a full check-in that rates 13 symptoms and 3 impacts on the 1 to 6 scale clinicians use for PMDD daily records; a calendar and Insights show when harder days come across cycles; logging is free, the visit PDF preview is free, and visit PDF export is Plus Lifetime (one-time). The report gives a doctor two cycles of daily ratings. No account; data stays on the iPhone. It does not diagnose or predict.
+- Tenderday is a private PMS and PMDD diary for iPhone: one turn of a dial logs how the day felt, with period days and notes, and a full check-in on a 1 to 6 scale; a calendar and Insights show when harder days come across cycles. Logging and the visit PDF preview are free; visit PDF export is Plus Lifetime (one-time). No account; data stays on the iPhone. It does not diagnose or predict.
 
 ## Apps
 - Foca on the App Store (iPhone and Mac): https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217
 - Foca on Google Play: https://play.google.com/store/apps/details?id=com.pomodoro.foca
 - Dayfold on the App Store: https://apps.apple.com/us/app/dayfold-countdown-widgets/id6802240198
 - Core on the App Store: https://apps.apple.com/us/app/core-interval-hiit-timer/id1562215374
+- Tenderday on the App Store: https://apps.apple.com/us/app/tenderday-pms-pmdd-diary/id6835023234
 
 ## Pages
 - Home (Foca): https://foca.work/
 - Dayfold: https://foca.work/dayfold.html
 - Core: https://foca.work/core.html
-- Tenderday (PMDD & PMS tracker, coming soon): https://foca.work/tenderday.html
+- Tenderday (private PMS and PMDD diary): https://foca.work/tenderday.html
 - Free PMDD self-check (3 questions based on DSM-5 criteria; private, not a diagnosis): https://foca.work/pmdd-self-check.html
 - Help / FAQ: https://foca.work/faq.html
 
