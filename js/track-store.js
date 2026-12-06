@@ -1,12 +1,13 @@
 (function () {
   // GA4 event store_click. Fires on any apps.apple.com or play.google.com link.
-  // Params: app (foca | dayfold | core), store (app_store | google_play),
+  // Params: app (foca | dayfold | core | tenderday), store (app_store | google_play),
   // link_url, page_path. transport_type beacon so the hit leaves before navigation.
   var APP_BY_ID = {
     "1526204217": "foca",
     "com.pomodoro.foca": "foca",
     "6802240198": "dayfold",
-    "1562215374": "core"
+    "1562215374": "core",
+    "6835023234": "tenderday"
   };
 
   function inferApp(anchor) {
