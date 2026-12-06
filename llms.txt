@@ -44,3 +44,4 @@
 - Due date countdown widget for iPhone: https://foca.work/guides/due-date-countdown-widget-iphone.html
 - Valentine's Day 2027 countdown widget for iPhone: https://foca.work/guides/valentines-day-2027-countdown-widget-iphone.html
 - Graduation countdown widget for iPhone: https://foca.work/guides/graduation-countdown-widget-iphone.html
+- PMDD diary vs default period tracker (why prediction apps fall short for PMS/PMDD documentation): https://foca.work/guides/pmdd-diary-vs-period-tracker.html
