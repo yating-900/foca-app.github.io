@@ -529,15 +529,19 @@ video.shot { display: block; background: #f6f4ef; }
   .guide-card-copy { padding: 24px; }
 }
 
-/* Download QR codes: only for desktop visitors (a phone can't scan its own screen) */
-.qr-row { display: none; }
+/* Download QR codes: a compact "Scan to download" card, shown only to desktop visitors */
+.qr-card { display: none; }
 @media (hover: hover) and (pointer: fine) and (min-width: 900px) {
-  .qr-row { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 18px; margin-top: 14px; }
-  .stack-copy .qr-row { justify-content: center; }
+  .qr-card { display: inline-flex; align-items: center; gap: 18px; margin-top: 16px; padding: 12px 20px 12px 12px;
+             background: var(--panel); border: 1px solid var(--line); border-radius: 18px; text-align: left; align-self: flex-start; }
+  .stack-copy .qr-card { align-self: center; }
 }
-.qr-card { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; }
-.qr-code { position: relative; display: block; width: 112px; height: 112px; padding: 5px; background: #fff; border-radius: 14px; }
+.qr-codes { display: flex; gap: 12px; }
+.qr { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.qr-code { position: relative; display: block; width: 88px; height: 88px; padding: 4px; background: #fff; border-radius: 10px; }
 .qr-code > img:first-child { display: block; width: 100%; height: 100%; }
-.qr-icon { position: absolute; left: 50%; top: 50%; width: 27%; height: 27%; transform: translate(-50%, -50%); border-radius: 22%; box-shadow: 0 0 0 3px #fff; }
-.qr-card figcaption { font-size: 13px; font-weight: 600; color: var(--muted); }
-.qr-note { max-width: 170px; font-size: 14px; line-height: 1.4; color: var(--faint); }
+.qr-icon { position: absolute; left: 50%; top: 50%; width: 27%; height: 27%; transform: translate(-50%, -50%); border-radius: 22%; box-shadow: 0 0 0 2px #fff; }
+.qr figcaption { font-size: 12px; font-weight: 600; color: var(--muted); }
+.qr-text { display: flex; flex-direction: column; gap: 4px; max-width: 190px; }
+.qr-text strong { font-size: 16px; font-weight: 600; color: var(--ink); }
+.qr-text span { font-size: 14px; line-height: 1.4; color: var(--faint); }
