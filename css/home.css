@@ -528,3 +528,16 @@ video.shot { display: block; background: #f6f4ef; }
   .guide-card-media img { height: 260px; }
   .guide-card-copy { padding: 24px; }
 }
+
+/* Download QR codes: only for desktop visitors (a phone can't scan its own screen) */
+.qr-row { display: none; }
+@media (hover: hover) and (pointer: fine) and (min-width: 900px) {
+  .qr-row { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 18px; margin-top: 14px; }
+  .stack-copy .qr-row { justify-content: center; }
+}
+.qr-card { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.qr-code { position: relative; display: block; width: 112px; height: 112px; padding: 5px; background: #fff; border-radius: 14px; }
+.qr-code > img:first-child { display: block; width: 100%; height: 100%; }
+.qr-icon { position: absolute; left: 50%; top: 50%; width: 27%; height: 27%; transform: translate(-50%, -50%); border-radius: 22%; box-shadow: 0 0 0 3px #fff; }
+.qr-card figcaption { font-size: 13px; font-weight: 600; color: var(--muted); }
+.qr-note { max-width: 170px; font-size: 14px; line-height: 1.4; color: var(--faint); }
