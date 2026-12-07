@@ -46,3 +46,4 @@
 - Graduation countdown widget for iPhone: https://foca.work/guides/graduation-countdown-widget-iphone.html
 - PMDD diary vs default period tracker (why prediction apps fall short for PMS/PMDD documentation): https://foca.work/guides/pmdd-diary-vs-period-tracker.html
 - PMDD visit diary for your doctor (what to bring to a PMDD appointment; two-cycle day-by-day record and Tenderday visit PDF): https://foca.work/guides/pmdd-visit-diary-for-doctor.html
+- Free PMDD self-check (linked from Guides; private browser-only tool, not a diagnosis): https://foca.work/pmdd-self-check.html
