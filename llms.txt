@@ -25,6 +25,7 @@
 - Core: https://foca.work/core.html
 - Tenderday (private PMS and PMDD diary): https://foca.work/tenderday.html
 - Free PMDD self-check (3 questions based on DSM-5 criteria; private, not a diagnosis): https://foca.work/pmdd-self-check.html
+- Days until / days since calculator (browser-only; not a due-date calculator; pin the day with Dayfold): https://foca.work/days-until.html
 - Help / FAQ: https://foca.work/faq.html
 
 ## Guides
@@ -47,3 +48,4 @@
 - PMDD diary vs default period tracker (why prediction apps fall short for PMS/PMDD documentation): https://foca.work/guides/pmdd-diary-vs-period-tracker.html
 - PMDD visit diary for your doctor (what to bring to a PMDD appointment; two-cycle day-by-day record and Tenderday visit PDF): https://foca.work/guides/pmdd-visit-diary-for-doctor.html
 - Free PMDD self-check (linked from Guides; private browser-only tool, not a diagnosis): https://foca.work/pmdd-self-check.html
+- Days until / days since calculator (also linked from Guides): https://foca.work/days-until.html
