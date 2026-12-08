@@ -322,6 +322,11 @@ video.shot { display: block; background: #f6f4ef; }
 .app-card.foca p { color: var(--muted); }
 .app-card.foca .go { color: var(--accent); }
 .plan ul { margin-top: 0; }
+.plan-price { color: var(--ink); font-size: 17px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+.plan-now { font-family: var(--serif); font-weight: 500; font-size: 36px; letter-spacing: -0.02em; line-height: 1; }
+.plan-was { color: var(--faint); font-size: 16px; }
+.plan-was s { color: var(--faint); }
+.plan-note { color: var(--muted); font-size: 15px; }
 
 /* Guide pages (/guides/*.html) */
 .guide-hero { padding-block: 24px 8px; max-width: 860px; display: flex; flex-direction: column; gap: 20px; }
@@ -548,3 +553,10 @@ video.shot { display: block; background: #f6f4ef; }
 .qr-text { display: flex; flex-direction: column; gap: 4px; max-width: 190px; }
 .qr-text strong { font-size: 16px; font-weight: 600; color: var(--ink); }
 .qr-text span { font-size: 14px; line-height: 1.4; color: var(--faint); }
+
+/* Holiday price strip, same treatment as the Black Friday strip on app pages */
+.campaign-strip { margin-top: 4px; }
+.campaign-strip p { display: flex; align-items: flex-start; gap: 14px; background: radial-gradient(circle at 0% 50%, #2a2016 0%, var(--panel) 45%); border: 1px solid rgba(244,197,155,.22); border-radius: 16px; padding: 14px 20px 14px 14px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.campaign-strip strong { color: var(--ink); font-weight: 600; }
+.campaign-date { flex: none; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 13px; letter-spacing: .02em; padding: 4px 10px; border-radius: 999px; margin-top: 1px; white-space: nowrap; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
