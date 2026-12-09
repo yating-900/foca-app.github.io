@@ -31,6 +31,10 @@
 ## Guides
 - Guides: https://foca.work/guides/
 - Pomodoro timer with guided stretch breaks: https://foca.work/guides/pomodoro-timer-with-stretch-breaks.html
+- How a Pomodoro timer works: https://foca.work/guides/pomodoro-timer-how-it-works.html
+- Deep work timer for Mac: https://foca.work/guides/deep-work-timer-mac.html
+- Concentration timer for Mac: https://foca.work/guides/concentration-timer-mac.html
+- Desk stretch break reminder for Mac: https://foca.work/guides/desk-stretch-break-reminder-mac.html
 - Christmas countdown widget for iPhone: https://foca.work/guides/christmas-countdown-widget-iphone.html
 - 聖誕節倒數放鎖定畫面（繁體中文）: https://foca.work/zh-tw/guides/christmas-countdown.html
 - Baby age widget (days since birth): https://foca.work/guides/baby-age-tracker-widget-iphone.html
