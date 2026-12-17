@@ -2,7 +2,7 @@
 > Indie apps by Foca Studio: Foca (Pomodoro focus timer with guided stretch breaks and ambient sounds), Dayfold (countdown and anniversary widgets), Core (interval and HIIT timer) and Tenderday (private PMS and PMDD diary for iPhone). Ad-free on iPhone and Mac.
 
 ## Key facts
-- Foca is a Pomodoro focus timer for iPhone, Mac and Android. It's ad-free on iPhone and Mac.
+- Foca is a Pomodoro focus timer for iPhone and Mac. It's ad-free on iPhone and Mac.
 - After each focus session, Foca guides a short stretch (neck, shoulders, back, hands, legs, full body) with illustrations and voice guidance.
 - Foca includes ambient sounds (more with Foca Plus), Auto-Run (custom rounds with Foca Plus) and focus statistics.
 - In Foca, a guided stretch can be started at any time from the timer screen.
@@ -14,7 +14,6 @@
 
 ## Apps
 - Foca on the App Store (iPhone and Mac): https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217
-- Foca on Google Play: https://play.google.com/store/apps/details?id=com.pomodoro.foca
 - Dayfold on the App Store: https://apps.apple.com/us/app/dayfold-countdown-widgets/id6802240198
 - Core on the App Store: https://apps.apple.com/us/app/core-interval-hiit-timer/id1562215374
 - Tenderday on the App Store: https://apps.apple.com/us/app/tenderday-pms-pmdd-diary/id6835023234
