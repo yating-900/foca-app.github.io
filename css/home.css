@@ -390,6 +390,12 @@ video.shot { display: block; background: #f6f4ef; }
   .guide-hero-split .lead { order: 5; font-size: 14.5px; line-height: 1.38; }
   .guide-hero-split .downloads { order: 6; }
   .guide-hero-split .byline { order: 7; }
+  /* Target guides: keep the App Store badge fully above the fold on a 390×844 screen. */
+  .guide-hero-cta .downloads { order: 3; }
+  .guide-hero-cta .widget-art { order: 4; }
+  .guide-hero-cta .guide-hero-caption { order: 5; }
+  .guide-hero-cta .lead { order: 6; }
+  .guide-hero-cta .byline { order: 7; }
 }
 @media (max-width: 560px) { .steps .shot { max-width: 200px; } }
 
