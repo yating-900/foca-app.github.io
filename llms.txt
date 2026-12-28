@@ -45,6 +45,7 @@
 - iPhone Lock Screen countdown widget: https://foca.work/guides/iphone-countdown-widget-lock-screen.html
 - Birthday countdown widget for iPhone: https://foca.work/guides/birthday-countdown-widget-iphone.html
 - 116 學測倒數放鎖定畫面（繁體中文）: https://foca.work/zh-tw/guides/xuece-countdown.html
+- 春節 2027 倒數放鎖定畫面（繁體中文）: https://foca.work/zh-tw/guides/chunjie-2027-countdown.html
 - Tabata timer for iPhone (20/10 × 8) in Core: https://foca.work/guides/tabata-timer-iphone.html
 - Due date countdown widget for iPhone: https://foca.work/guides/due-date-countdown-widget-iphone.html
 - Valentine's Day 2027 countdown widget for iPhone: https://foca.work/guides/valentines-day-2027-countdown-widget-iphone.html
